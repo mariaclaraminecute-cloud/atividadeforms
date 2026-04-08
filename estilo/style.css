@@ -1,63 +1,90 @@
 * {
-    text-align:center;
+    text-align: center;
     margin-bottom: 20px;
-    background-color: #ffe7f0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 10px;
+    background-color: #ffcde0;
 }
 
 h1 {
     color: deeppink;
     text-shadow: 2px 2px 4px #ac106e;
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color:linear-gradient (#ff3988, #ffc7dd);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     background: linear-gradient(to right, #ff69b1, hsl(323, 100%, 92%));
-
+    margin: 0 0 20px 0;
 }
 
 label {
     color: #fd448b;
     font-weight: bold;
     font-size: 20px;
-     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-     background-color: #ffc5dc;
-     margin: 30px;
-}
-
-hr {
-    color:#d40b5b;
-    background-color: #ff9cc4;
-    height: 5px;
-   
+    margin: 0 auto;
+    text-align: left;
+    display: block;
+    width: 100%;
+    max-width: 500px;
 }
 
 input {
-    border-color: #ffdbe9;
-    width: 20%;
+    width: 100%;
+    max-width: 500px;
     padding: 5px;
-    margin-bottom: 15px;
-    background-color: #ffcce1;
+    margin: 0 auto 15px auto;
+    background-color: #ffbcd8;
     border-radius: 7px;
     border: none;
-    
-    
+    display: block;
 }
-
 
 button {
     background-color: #ffbcd6;
-    border-color: #a3004c;
-      width: 20%;
+    width: 100%;
+    max-width: 300px;
     padding: 5px;
-    margin-bottom: 15px;
+    margin: 0 auto 15px auto;
     border: none;
     border-radius: 5px;
     color: #fc3c99;
     font-weight: bold;
-     font-size: 15px;
+    font-size: 15px;
+    display: block;
 }
 
 button:hover {
     transform: scale(1.1);
     background-color: #ff83b2;
+}
 
+form {
+    border: 2px solid #ff9cc4;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 550px;
+    background-color: #ffd6e7;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    input {
+        max-width: 400px;
+    }
+
+    button {
+        max-width: 250px;
+    }
+}
+
+@media (min-width: 769px) {
+    input {
+        max-width: 500px;
+    }
+
+    button {
+        max-width: 300px;
+    }
 }
